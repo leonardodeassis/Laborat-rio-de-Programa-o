@@ -1,0 +1,8 @@
+As dependencias (Hibernate/JPA e driver JDBC do MySQL) agora sao baixadas pelo Maven, conforme o pom.xml.
+No IntelliJ: abra o projeto, clique com o botao direito em pom.xml > "Add as Maven Project" (ou Maven > Reload).
+
+Esta pasta so e necessaria se voce NAO quiser usar o Maven. Nesse caso, baixe e adicione ao projeto:
+    - mysql-connector-j-8.x.x.jar   https://dev.mysql.com/downloads/connector/j/  ("Platform Independent")
+    - o pacote do Hibernate ORM 6.6 (hibernate-core e todas as suas dependencias, incluindo jakarta.persistence-api)
+      https://hibernate.org/orm/releases/6.6/
+Para o JDBC puro (BIBLIOTECA_PERSISTENCIA=jdbc) o driver do MySQL e suficiente, mas o projeto so compila com a API do JPA no classpath.
